@@ -1,0 +1,21 @@
+# Secrets — never commit these
+*.env
+secrets.ps1
+config.local.ps1
+
+# Credentials files
+*secret*
+*credential*
+*password*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PowerShell
+*.ps1xml
+profile.ps1
+
+# Logs
+*.log

@@ -1,0 +1,4 @@
+DisplayName,UserPrincipalName,Department,JobTitle,Password,Groups
+John Doe,john.doe@niazi199743gmail.onmicrosoft.com,IT,Cloud Engineer,TempPass123!,IT-Team
+Jane Smith,jane.smith@niazi199743gmail.onmicrosoft.com,HR,Manager,TempPass123!,HR-Team
+Alex Chen,alex.chen@niazi199743gmail.onmicrosoft.com,Finance,Analyst,TempPass123!,Finance-Team

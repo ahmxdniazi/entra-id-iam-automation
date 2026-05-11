@@ -1,0 +1,138 @@
+<svg width="1280" height="400" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e1a"/>
+      <stop offset="50%" style="stop-color:#0d1526"/>
+      <stop offset="100%" style="stop-color:#0a1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0078d4"/>
+      <stop offset="100%" style="stop-color:#00b4d8"/>
+    </linearGradient>
+    <linearGradient id="glow1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0078d4;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#0078d4;stop-opacity:0"/>
+    </linearGradient>
+    <filter id="blur1">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <filter id="blur2">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <clipPath id="clip">
+      <rect width="1280" height="400" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Background -->
+    <rect width="1280" height="400" fill="url(#bg)"/>
+
+    <!-- Glow blobs -->
+    <ellipse cx="200" cy="200" rx="300" ry="200" fill="#0078d4" opacity="0.08" filter="url(#blur1)"/>
+    <ellipse cx="1100" cy="150" rx="250" ry="180" fill="#00b4d8" opacity="0.06" filter="url(#blur1)"/>
+    <ellipse cx="640" cy="400" rx="400" ry="150" fill="#0d3b6e" opacity="0.15" filter="url(#blur1)"/>
+
+    <!-- Grid lines -->
+    <g opacity="0.06" stroke="#4a9eff" stroke-width="0.5">
+      <line x1="0" y1="50" x2="1280" y2="50"/>
+      <line x1="0" y1="100" x2="1280" y2="100"/>
+      <line x1="0" y1="150" x2="1280" y2="150"/>
+      <line x1="0" y1="200" x2="1280" y2="200"/>
+      <line x1="0" y1="250" x2="1280" y2="250"/>
+      <line x1="0" y1="300" x2="1280" y2="300"/>
+      <line x1="0" y1="350" x2="1280" y2="350"/>
+      <line x1="100" y1="0" x2="100" y2="400"/>
+      <line x1="200" y1="0" x2="200" y2="400"/>
+      <line x1="300" y1="0" x2="300" y2="400"/>
+      <line x1="400" y1="0" x2="400" y2="400"/>
+      <line x1="500" y1="0" x2="500" y2="400"/>
+      <line x1="600" y1="0" x2="600" y2="400"/>
+      <line x1="700" y1="0" x2="700" y2="400"/>
+      <line x1="800" y1="0" x2="800" y2="400"/>
+      <line x1="900" y1="0" x2="900" y2="400"/>
+      <line x1="1000" y1="0" x2="1000" y2="400"/>
+      <line x1="1100" y1="0" x2="1100" y2="400"/>
+      <line x1="1200" y1="0" x2="1200" y2="400"/>
+    </g>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#accent)"/>
+
+    <!-- Shield icon (left side) -->
+    <g transform="translate(88, 130)">
+      <!-- Outer shield -->
+      <path d="M56 0 L112 20 L112 70 Q112 110 56 130 Q0 110 0 70 L0 20 Z" fill="#0d1f3a" stroke="#0078d4" stroke-width="1.5" opacity="0.9"/>
+      <!-- Inner shield glow -->
+      <path d="M56 10 L102 27 L102 70 Q102 104 56 120 Q10 104 10 70 L10 27 Z" fill="url(#glow1)" opacity="0.5"/>
+      <!-- Lock icon inside shield -->
+      <rect x="38" y="60" width="36" height="28" rx="4" fill="#0078d4" opacity="0.9"/>
+      <path d="M44 60 L44 50 Q44 38 56 38 Q68 38 68 50 L68 60" fill="none" stroke="#0078d4" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="56" cy="74" r="4" fill="white" opacity="0.9"/>
+      <!-- Check mark -->
+      <path d="M30 145 L42 157 L70 130" fill="none" stroke="#00b4d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    </g>
+
+    <!-- Main title -->
+    <text x="248" y="168" font-family="'Segoe UI', Arial, sans-serif" font-size="48" font-weight="700" fill="white" letter-spacing="-1">Entra ID IAM Automation</text>
+
+    <!-- Subtitle -->
+    <text x="248" y="210" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="400" fill="#7ab8e8" letter-spacing="0.5">Bulk User &amp; Group Provisioning via Microsoft Graph API</text>
+
+    <!-- Accent line -->
+    <rect x="248" y="228" width="320" height="2" fill="url(#accent)" rx="1"/>
+
+    <!-- Tag pills -->
+    <g transform="translate(248, 252)">
+      <!-- PowerShell pill -->
+      <rect x="0" y="0" width="108" height="30" rx="15" fill="#1a2a4a" stroke="#0078d4" stroke-width="1"/>
+      <text x="54" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#4a9eff" text-anchor="middle" font-weight="500">⚡ PowerShell</text>
+
+      <!-- Graph API pill -->
+      <rect x="118" y="0" width="122" height="30" rx="15" fill="#1a2a4a" stroke="#0078d4" stroke-width="1"/>
+      <text x="179" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#4a9eff" text-anchor="middle" font-weight="500">🔗 Graph API</text>
+
+      <!-- Zero Trust pill -->
+      <rect x="250" y="0" width="108" height="30" rx="15" fill="#1a2a4a" stroke="#00b4d8" stroke-width="1"/>
+      <text x="304" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#00b4d8" text-anchor="middle" font-weight="500">🛡️ Zero Trust</text>
+
+      <!-- RBAC pill -->
+      <rect x="368" y="0" width="80" height="30" rx="15" fill="#1a2a4a" stroke="#00b4d8" stroke-width="1"/>
+      <text x="408" y="20" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#00b4d8" text-anchor="middle" font-weight="500">🔐 RBAC</text>
+    </g>
+
+    <!-- Right side — stats cards -->
+    <g transform="translate(860, 100)">
+      <!-- Card 1 -->
+      <rect x="0" y="0" width="160" height="80" rx="10" fill="#0d1f3a" stroke="#0078d4" stroke-width="1" opacity="0.9"/>
+      <text x="80" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#4a9eff" text-anchor="middle">3</text>
+      <text x="80" y="56" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#7ab8e8" text-anchor="middle">Users Provisioned</text>
+      <rect x="20" y="70" width="120" height="2" rx="1" fill="url(#accent)" opacity="0.4"/>
+
+      <!-- Card 2 -->
+      <rect x="180" y="0" width="160" height="80" rx="10" fill="#0d1f3a" stroke="#00b4d8" stroke-width="1" opacity="0.9"/>
+      <text x="260" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#00b4d8" text-anchor="middle">4</text>
+      <text x="260" y="56" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#7ab8e8" text-anchor="middle">Groups Created</text>
+      <rect x="200" y="70" width="120" height="2" rx="1" fill="url(#accent)" opacity="0.4"/>
+
+      <!-- Card 3 -->
+      <rect x="0" y="100" width="340" height="80" rx="10" fill="#0d1f3a" stroke="#0d3b6e" stroke-width="1" opacity="0.9"/>
+      <text x="170" y="136" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#4a9eff" text-anchor="middle">🔑  OAuth 2.0 Client Credentials</text>
+      <text x="170" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#5a8ab0" text-anchor="middle">Secure app-only authentication flow</text>
+
+      <!-- Card 4 -->
+      <rect x="0" y="200" width="340" height="80" rx="10" fill="#0d1f3a" stroke="#0d3b6e" stroke-width="1" opacity="0.9"/>
+      <text x="170" y="236" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#00b4d8" text-anchor="middle">📋  CSV-Driven Provisioning</text>
+      <text x="170" y="260" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#5a8ab0" text-anchor="middle">Bulk operations from structured input</text>
+    </g>
+
+    <!-- Bottom info bar -->
+    <rect x="0" y="360" width="1280" height="40" fill="#060d1a" opacity="0.7"/>
+    <text x="40" y="385" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#3a6a9a">Project 1 of 5 — Entra ID IAM Roadmap</text>
+    <text x="640" y="385" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#3a6a9a" text-anchor="middle">Microsoft Entra ID · PowerShell · Graph API · IAM · Zero Trust</text>
+    <text x="1240" y="385" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#3a6a9a" text-anchor="end">Beginner Level ✓</text>
+
+    <!-- Bottom accent bar -->
+    <rect x="0" y="397" width="1280" height="3" fill="url(#accent)"/>
+  </g>
+</svg>
